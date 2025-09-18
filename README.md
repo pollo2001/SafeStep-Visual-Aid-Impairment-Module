@@ -1,6 +1,6 @@
 # Visual Aid Module – ESP32-CAM Project 👁️‍🗨️
 
-A **Visual Aid module** using the **ESP32-CAM** designed to assist visually impaired users. The system streams video to a **YOLO-based object detection framework** for real-time hazard alerts and audio guidance. Firmware can be updated **over-the-air (OTA)**, making it easy to deploy improvements without physically accessing the device.
+A **Visual Aid module** using the **ESP32-CAM** designed to assist visually impaired users. The system streams video to a **YOLO-based object detection framework** for real-time hazard alerts and audio guidance. Firmware can be updated **over-the-air (OTA)**, making it easy to deploy improvements without physically accessing the device. Full project details available [here](https://sites.google.com/ucsd.edu/ece196-spring-2025/home).
 
 ## Features ✨
 - Real-time object detection via YOLO framework

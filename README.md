@@ -17,6 +17,25 @@ A **Visual Aid module** using the **ESP32-CAM** designed to assist visually impa
 4. Firmware updates can be applied OTA for rapid iteration.
 5. Team software handles processing and mechanical integration for complete system deployment.
 
+## Firmware Snippets 💻
+
+### Capture and Stream Video
+```c
+#include "esp_camera.h"
+#include "WiFi.h"
+
+void startCameraServer() {
+    camera_config_t config;
+    // ... camera pin configs here
+    esp_camera_init(&config);
+    startCameraServer();
+}
+
+void loop() {
+    ArduinoOTA.handle(); // OTA updates
+}
+```
+
 ## Credits 🙌
 - **Hardware & Firmware**: Genaro Salazar Ruiz  
 - **YOLO AI Framework Code**: Purab Balani  
